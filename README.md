@@ -1,4 +1,3 @@
-[README.txt](https://github.com/user-attachments/files/36843011/README.txt)
 VotV ZipFix 1.1.0 — фикс потери данных на Zip-диске (Alpha 0.10.0_2)
 =====================================================================
 
