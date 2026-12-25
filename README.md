@@ -3,10 +3,10 @@ VotV ZipFix 1.1.0 — фикс потери данных на Zip-диске (Al
 
 Содержимое:
   
-  ● ZipFix-1.1.0.zip         — установка через Gale (Settings/Mods -> Install from file)
+  ● [ZipFix-1.1.0.zip](ZipFix-1.1.0.zip?raw=true)        — установка через Gale (Settings/Mods -> Install from file)
                              или любой Thunderstore-совместимый менеджер.
  
-  ● ZipFix-1.1.0-manual.zip  — ручная установка (распаковать в папку shimloader\mod или
+  ● [ZipFix-1.1.0-manual.zip](ZipFix-1.1.0-manual.zip?raw=true) — ручная установка (распаковать в папку shimloader\mod или
                              Binaries\Win64\Mods); внутри INSTALL.txt.
 
 Кратко: блоки, записанные с флоппи на Zip-диск через буфер ПК, больше не пропадают
@@ -18,3 +18,5 @@ VotV ZipFix 1.1.0 — фикс потери данных на Zip-диске (Al
 
 Проверка: после запуска игры в C:\Users\Public\votvfix\zipfix.log должны быть
 4 строки "hook registered" и "ZipFix ready".
+
+
